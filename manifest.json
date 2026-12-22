@@ -2,7 +2,7 @@
   "id": "shelly_mqtt",
   "type": "integration",
   "name": "Shelly MQTT",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "description": "Shelly Pro / Plus devices over MQTT — live + cumulative energy from EM channels, plus historical backfill from device flash on Pro 3EM",
   "icon": "Zap",
   "repo": "mchacher/sowel-plugin-shelly-mqtt",
@@ -71,5 +71,15 @@
       "required": false
     }
   ],
-  "apiVersion": 2
+  "apiVersion": 2,
+  "requires": [
+    {
+      "capability": "mqtt-broker",
+      "settings": {
+        "url": "mqtt_url",
+        "username": "mqtt_username",
+        "password": "mqtt_password"
+      }
+    }
+  ]
 }
